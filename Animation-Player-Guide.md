@@ -1,0 +1,1 @@
+https://docs.godotengine.org/en/stable/tutorials/2d/2d_sprite_animation.html
